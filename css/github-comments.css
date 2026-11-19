@@ -1,0 +1,38 @@
+.github-comments-heading,
+.github-comment-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+}
+
+.github-comments-heading {
+  justify-content: space-between;
+}
+
+.github-comments-heading h2 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.github-comments-status,
+.github-comment-date {
+  color: var(--sec-text-color);
+  font-size: 0.9rem;
+}
+
+.github-comments-status:empty {
+  display: none;
+}
+
+.github-comment {
+  border-top: 1px solid var(--line-color);
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+}
+
+.github-comment-body {
+  margin: 0.5rem 0 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
