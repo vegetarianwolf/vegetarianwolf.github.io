@@ -6,3 +6,71 @@
 .github-comments .utterances {
   max-width: 100%;
 }
+
+.blog-comment {
+  margin: 1rem 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line-color);
+}
+
+.blog-comment-meta,
+.blog-comment-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+}
+
+.blog-comment-date,
+.blog-comments-status,
+.blog-comment-account,
+.blog-comment-feedback {
+  color: var(--sec-text-color);
+  font-size: 0.9rem;
+}
+
+.blog-comment-body {
+  margin-top: 0.5rem;
+  overflow-wrap: anywhere;
+}
+
+.blog-comment-body img {
+  max-width: 100%;
+}
+
+.blog-comment-plain {
+  white-space: pre-wrap;
+}
+
+.blog-comment-compose {
+  margin-top: 1.25rem;
+}
+
+.blog-comment-compose textarea {
+  width: 100%;
+  padding: 0.6rem;
+  color: var(--text-color);
+  background: var(--board-bg-color);
+  border: 1px solid var(--line-color);
+  border-radius: 4px;
+  resize: vertical;
+}
+
+.blog-comment-actions button {
+  margin-top: 0.5rem;
+  padding: 0.35rem 0.8rem;
+  color: var(--text-color);
+  background: var(--board-bg-color);
+  border: 1px solid var(--sec-text-color);
+  border-radius: 4px;
+}
+
+.blog-comment-feedback,
+.blog-comments-status {
+  margin: 0.5rem 0;
+}
+
+.blog-comment-feedback:empty,
+.blog-comments-status:empty {
+  display: none;
+}
